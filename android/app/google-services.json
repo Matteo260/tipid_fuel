@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500606293711",
+    "project_id": "fueltrack-ph",
+    "storage_bucket": "fueltrack-ph.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500606293711:android:914014681e82b4079609ba",
+        "android_client_info": {
+          "package_name": "com.example.fueltrack_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdqAyLQ0b08ycqX3WipZB9Ndgz3EDbgU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

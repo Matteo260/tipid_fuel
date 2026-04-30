@@ -1,0 +1,55 @@
+name: tipid_fuel
+description: Fuel tracking app for Acido (TipidFuel)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- LOCAL STORAGE & AUTH ---
+  sqflite: ^2.3.0 
+  path: ^1.9.0 
+  shared_preferences: ^2.2.3 
+
+  # --- UI & CHARTS ---
+  fl_chart: ^0.70.0 
+  cupertino_icons: ^1.0.8 
+  image_picker: ^1.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0 
+  # ✅ Added for automatic icon generation
+  flutter_launcher_icons: ^0.13.1
+
+# ✅ ICON CONFIGURATION (Updated for better padding)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logos/logo.png"
+  min_sdk_android: 21 
+  adaptive_icon_background: "#F8F9FE"
+  # Ginamit natin ang image_ratio para lumiit yung logo sa loob ng bilog
+  # Ang 0.7 ay magbibigay ng sapat na "safe zone" or padding
+  adaptive_icon_foreground: "assets/logos/logo.png"
+  image_ratio_android: 0.7 
+
+flutter:
+  uses-material-design: true
+
+  # --- ASSETS CONFIGURATION ---
+  assets:
+    - assets/logos/logo.png
+    - assets/logos/shell.png
+    - assets/logos/petron.png
+    - assets/logos/caltex.png
+    - assets/logos/seaoil.png
+    - assets/logos/unioil.png
+    - assets/logos/phoenix.png
+    - assets/logos/cleanfuel.png
+    - assets/logos/jetti.png
